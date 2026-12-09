@@ -1,24 +1,24 @@
 class Ohya < Formula
   desc "Shared local-first memory for coding agents"
   homepage "https://github.com/nibzard/ohya"
-  version "0.9.0"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nibzard/ohya/releases/download/v0.9.0/ohya_v0.9.0_darwin_arm64.tar.gz"
-      sha256 "946b1e71bc4220764efd98f19a827f618d6387292fffa89bcbe0be9ed309bf3e"
+      url "https://github.com/nibzard/ohya/releases/download/v0.10.0/ohya_v0.10.0_darwin_arm64.tar.gz"
+      sha256 "3a14586d5f2707e0fc69ec0a036410c77bfbea683f5ce15ad01d44f8efc2a646"
     end
     on_intel do
-      url "https://github.com/nibzard/ohya/releases/download/v0.9.0/ohya_v0.9.0_darwin_amd64.tar.gz"
-      sha256 "38e65d913c282b2e41d44a367aa53b76d7caad217726141ca0c637441ad33612"
+      url "https://github.com/nibzard/ohya/releases/download/v0.10.0/ohya_v0.10.0_darwin_amd64.tar.gz"
+      sha256 "8221e77e8bdcddf6b3a8f9b4724212a556e2d10ee902f01c8cee31b93f93b736"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/nibzard/ohya/releases/download/v0.9.0/ohya_v0.9.0_linux_amd64.tar.gz"
-    sha256 "0ad3586eb8736c99a20beb076315c355290ec6b4d08a68d9a853e57b2df66ee1"
+    url "https://github.com/nibzard/ohya/releases/download/v0.10.0/ohya_v0.10.0_linux_amd64.tar.gz"
+    sha256 "1b3e0eedf1e3cbf765c3a46a2a0f00671cf64ff55849a797f81f7e48ae4939da"
   end
 
   def install
